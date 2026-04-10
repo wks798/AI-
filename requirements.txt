@@ -1,0 +1,43 @@
+# 挂壁Agent 依赖
+# 安装: pip install -r requirements.txt
+
+# ---- 核心框架 ----
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+langgraph>=0.2.0
+
+# ---- LLM 接入 ----
+langchain-openai>=0.2.0        # DeepSeek / Kimi / OpenAI (兼容 OpenAI 协议)
+anthropic>=0.40.0              # Claude
+langchain-anthropic>=0.3.0
+
+# ---- Embedding ----
+sentence-transformers>=3.0.0   # 本地中文 Embedding
+langchain-huggingface>=0.1.0
+
+# ---- 向量数据库 ----
+chromadb>=0.5.0
+langchain-chroma>=0.1.0
+
+# ---- 文档加载 ----
+pypdf>=4.0.0
+python-docx>=1.0.0
+unstructured>=0.15.0
+
+# ---- 工具 ----
+tavily-python>=0.5.0           # Tavily 搜索
+google-search-results>=2.4.0   # SerpAPI 搜索（备用）
+wikipedia>=1.4.0
+
+# ---- 小红书爬虫 ----
+playwright>=1.40.0             # 浏览器自动化
+# 安装后还需执行: playwright install chromium
+
+# ---- 记忆存储 ----
+langgraph-checkpoint-sqlite>=2.0.0
+
+# ---- 环境与工具 ----
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+rich>=13.0.0                   # 美化终端输出
